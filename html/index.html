@@ -1,0 +1,1326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Title -->
+    <title>Erkeselam Million | AI-Powered Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Erkeselam Million is an AI-Powered Full-Stack Application Developer based in Addis Ababa, Ethiopia."
+    />
+
+    <!-- CSS here -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font/bootstrap-icons.css" rel="stylesheet" />
+    <link href="assets/css/jquery.animatedheadline.css" rel="stylesheet" />
+    <link href="assets/css/magnific-popup.css" rel="stylesheet" />
+    <link href="assets/css/swiper-bundle.min.css" rel="stylesheet" />
+    <link href="assets/css/scrollCue.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/modern.css" rel="stylesheet" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="mariam__wraper">
+      <!-- loading -->
+      <div class="loading text-center">
+        <div class="spinner-border" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+      </div>
+      <!--menu toggle-->
+      <button
+        class="button-toggle"
+        id="buttonToggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+      </button>
+
+      <!--header-->
+      <header class="header header--left">
+        <div class="header__container">
+          <div class="header__logo">
+            <a href="index.html" aria-label="Erkeselam Million home"
+              ><span class="modern-logo">Erkeselam<span>.M</span></span></a
+            >
+          </div>
+
+          <nav class="header__nav">
+            <div class="header__nav__cross">
+              <i class="bi bi-x-lg"></i>
+            </div>
+            <ul class="nav">
+              <li class="nav__item">
+                <a class="nav__link active" aria-current="page" href="#home"
+                  >Home</a
+                >
+              </li>
+              <li class="nav__item">
+                <a class="nav__link" href="#about">about</a>
+              </li>
+              <li class="nav__item">
+                <a class="nav__link" href="#skills">skills</a>
+              </li>
+              <li class="nav__item">
+                <a class="nav__link" href="#services">services</a>
+              </li>
+              <li class="nav__item">
+                <a class="nav__link" href="#portfolio">portfolio</a>
+              </li>
+              <li class="nav__item">
+                <a class="nav__link" href="#blog">blog</a>
+              </li>
+              <li class="nav__item">
+                <a class="nav__link" href="#contact">contact</a>
+              </li>
+            </ul>
+          </nav>
+
+          <div class="header__switch-mode">
+            <div class="switch-mode">
+              <button
+                class="switch-mode__icon switch-mode--light"
+                onclick="setTheme('light')"
+                title="Light mode"
+              >
+                <i class="bi bi-sun"></i>
+              </button>
+
+              <button
+                class="switch-mode__icon switch-mode--dark"
+                onclick="setTheme('dark')"
+                title="dark mode"
+              >
+                <i class="bi bi-moon-fill"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!--Main-->
+      <main class="main">
+        <!-- Home section -->
+        <section
+          class="home vh-100"
+          id="home"
+          style="background-image: url(&quot;assets/images/bg/bg-1.jpg&quot;)"
+        >
+          <div class="container" data-cues="fadeIn">
+            <div class="row">
+              <div class="col-lg-12">
+                <div class="home__content vh-100">
+                  <div class="home__social-media">
+                    <ul class="social-media">
+                      <li class="social-media__item">
+                        <a href="#" class="social-media__link"
+                          ><i class="bi bi-facebook"></i
+                        ></a>
+                      </li>
+                      <li class="social-media__item">
+                        <a href="#" class="social-media__link"
+                          ><i class="bi bi-twitter-x"></i
+                        ></a>
+                      </li>
+                      <li class="social-media__item">
+                        <a href="#" class="social-media__link"
+                          ><i class="bi bi-instagram"></i
+                        ></a>
+                      </li>
+                      <li class="social-media__item">
+                        <a
+                          href="https://www.linkedin.com/in/erkeselam-million-571839227/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="social-media__link"
+                          aria-label="LinkedIn"
+                          ><i class="bi bi-linkedin"></i
+                        ></a>
+                      </li>
+                      <li class="social-media__item">
+                        <a
+                          href="https://github.com/Erkeselam"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="social-media__link"
+                          aria-label="GitHub"
+                          ><i class="bi bi-github"></i
+                        ></a>
+                      </li>
+                      <li class="social-media__item">
+                        <a
+                          href="https://wa.me/251905443865"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="social-media__link"
+                          aria-label="WhatsApp"
+                          ><i class="bi bi-whatsapp"></i
+                        ></a>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <!-- banner -->
+                  <div class="home__banner">
+                    <div class="banner">
+                      <h6 class="banner__subtitle">Hi There,</h6>
+                      <h1 class="banner__title cd-headline clip">
+                        I Am
+                        <span class="cd-words-wrapper">
+                          <b class="is-visible"
+                            >an AI-Powered Full-Stack Developer</b
+                          >
+                          <b>a Freelancer</b>
+                        </span>
+                      </h1>
+                      <p class="banner__desc">
+                        AI-Powered Full-Stack Application Developer focused on
+                        modern, responsive, and user-friendly web applications.
+                      </p>
+                      <a href="#about" class="btn-default">
+                        <i class="bi bi-person-circle"></i>
+                        <span> More About Me</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- info -->
+                  <div class="home__info">
+                    <div class="info">
+                      <div class="info__item">
+                        <p class="mb-0">Email:</p>
+                        <p class="mb-0">erkuye.1241@gmail.com</p>
+                      </div>
+
+                      <div class="info__item">
+                        <p class="mb-0">WhatsApp:</p>
+                        <p class="mb-0">+251905443865</p>
+                      </div>
+
+                      <div class="info__item">
+                        <p class="mb-0">Location:</p>
+                        <p class="mb-0">Addis Ababa, Ethiopia</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- About section -->
+        <section class="about section section--white" id="about">
+          <div class="container">
+            <!-- heading -->
+            <div class="row" data-cues="fadeIn">
+              <div class="col-12">
+                <div class="heading">
+                  <div class="heading__shape"></div>
+                  <div class="heading__content">
+                    <h2>About me</h2>
+                    <p>Main informations about me and what I love to do.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- profile+ details -->
+            <div class="row" data-cues="fadeIn">
+              <div class="col-xl-5 mb-24">
+                <div class="profile card card--img">
+                  <img
+                    src="assets/images/about/erkeselam-million.webp"
+                    alt="Erkeselam Million"
+                    class="profile__img"
+                  />
+                </div>
+              </div>
+              <div class="col-xl-7">
+                <div class="details card card--light">
+                  <h3 class="details__title">
+                    Hello,<br />I'm Erkeselam Million, Based in Addis Ababa
+                  </h3>
+                  <p class="details__desc">
+                    I am an AI-Powered Full-Stack Application Developer with a
+                    strong interest in building modern, responsive, and
+                    user-friendly web applications.
+                  </p>
+                  <p class="details__desc">
+                    I recently completed the six-month Evangadi Tech Bootcamp,
+                    where I focused on AI-Powered Full-Stack Application
+                    Development. Throughout the program, I developed practical
+                    skills in frontend development using React, Vite, JavaScript
+                    (ES6+), and Bootstrap; backend development using Node.js,
+                    Express.js, REST APIs, and authentication; and database
+                    management using MySQL.
+                  </p>
+                  <p class="details__desc">
+                    I also gained experience working with development tools such
+                    as Git, GitHub, Postman, and Trello.
+                  </p>
+                  <p class="details__desc">
+                    I enjoy solving problems, learning new technologies, and
+                    building applications that combine modern web development
+                    with AI-powered capabilities. I am continuously improving my
+                    skills and looking forward to contributing to meaningful
+                    software development projects.
+                  </p>
+
+                  <ul class="details__list">
+                    <li><span>WhatsApp :</span> +251905443865</li>
+                    <li>
+                      <span>Email :</span
+                      ><a href="mailto:erkuye.1241@gmail.com"
+                        >erkuye.1241@gmail.com</a
+                      >
+                    </li>
+                    <li><span>Location :</span> Addis Ababa, Ethiopia</li>
+                    <li>
+                      <span>LinkedIn :</span
+                      ><a
+                        href="https://www.linkedin.com/in/erkeselam-million-571839227/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Erkeselam Million</a
+                      >
+                    </li>
+                    <li>
+                      <span>GitHub :</span
+                      ><a
+                        href="https://github.com/Erkeselam"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Erkeselam</a
+                      >
+                    </li>
+                    <li><span>Freelancer :</span> Available</li>
+                  </ul>
+
+                  <div class="details__btn">
+                    <a href="assets/images/cv.pdf" class="btn-default" download>
+                      <i class="bi bi-cloud-arrow-down-fill"></i>
+                      <span>Downland My CV</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- features -->
+            <div class="row justify-content-center features__row" data-cues="fadeIn">
+              <!-- feature 1 -->
+              <div class="col-lg-3 col-sm-6">
+                <div class="feature card card--light">
+                  <h1 class="feature__number">+4</h1>
+                  <p class="feature__text">Completed Projects</p>
+                </div>
+              </div>
+              <!-- feature 1 -->
+              <div class="col-lg-3 col-sm-6">
+                <div class="feature card card--light">
+                  <h1 class="feature__number">0</h1>
+                  <p class="feature__text">Happy Customers</p>
+                </div>
+              </div>
+              <!-- feature 1 -->
+              <div class="col-lg-3 col-sm-6">
+                <div class="feature card card--light">
+                  <h1 class="feature__number">1</h1>
+                  <p class="feature__text">Years of experience</p>
+                </div>
+              </div>
+              <!-- feature 1 -->
+              <!-- <div class="col-lg-3 col-sm-6" >
+                  <div class="feature card card--light">
+                    <h1 class="feature__number">+15</h1>
+                    <p class="feature__text">awards won</p>
+                  </div>
+                </div> -->
+            </div>
+
+            <!-- experience -->
+            <!--<div class="row" data-cues="fadeIn"> -->
+            <!-- Experience -->
+            <!-- <div class="col-lg-6">
+                  <div class="timeline card card--light ">
+                      <div class="timeline__single">
+                        <h4 class="timeline__single__title"> Experience</h4>
+                          
+                        <div class="timeline__item ">
+                          <img src="assets/images/about/exp.png" alt="" class="timeline__item__img">
+  
+                          <div class="timeline__item__content">
+                            <h6>Senior Web Developer</h6>
+                            <p>
+                              <span>Spotify</span>
+                              <span class="dot"></span>
+                              <span>Full time</span>
+                            </p>
+                           
+                            <div >
+                              <span>Jun 2019 - Present</span>
+                              <span class="dot"></span>
+                              <span> 4 years 9 mos</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="timeline__item ">
+                          <img src="assets/images/about/exp.png" alt="" class="timeline__item__img">
+  
+                          <div class="timeline__item__content">
+                            <h6>Mid-Level Web Developer</h6>
+                            <p>
+                              <span>Spotify</span>
+                              <span class="dot"></span>
+                              <span>Full time</span>
+                            </p>
+                           
+                            <div >
+                              <span>Jun 2019 - Present</span>
+                              <span class="dot"></span>
+                              <span> 4 years 9 mos</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="timeline__item ">
+                          <img src="assets/images/about/exp.png" alt="" class="timeline__item__img">
+  
+                          <div class="timeline__item__content">
+                            <h6>Junoir Web Developer</h6>
+                            <p>
+                              <span>Spotify</span>
+                              <span class="dot"></span>
+                              <span>Full time</span>
+                            </p>
+                           
+                            <div >
+                              <span>Jun 2019 - Present</span>
+                              <span class="dot"></span>
+                              <span> 4 years 9 mos</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                  </div> 
+                 </div>
+                  <div class="col-lg-6">
+                    <div class="timeline card card--light ">
+                      <div class="timeline__single">
+                        <h4 class="timeline__single__title"> Education </h4>
+                        <div class="timeline__item ">
+                          <img src="assets/images/about/edu.png" alt="" class="timeline__item__img">
+
+                          <div class="timeline__item__content">
+                            <h6>Enginering Degree</h6>
+                            <p>
+                              <span>Paris University</span>
+                              <span class="dot"></span>
+                              <span>Full time</span>
+                            </p>
+                          
+                            <div >
+                              <span>Jun 2019 - Present</span>
+                              <span class="dot"></span>
+                              <span> 4 years 9 mos</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="timeline__item ">
+                          <img src="assets/images/about/edu.png" alt="" class="timeline__item__img">
+
+                          <div class="timeline__item__content">
+                            <h6>Master Degree</h6>
+                            <p>
+                              <span>Paris University</span>
+                              <span class="dot"></span>
+                              <span>Full time</span>
+                            </p>
+                          
+                            <div >
+                              <span>Jun 2019 - Present</span>
+                              <span class="dot"></span>
+                              <span> 4 years 9 mos</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="timeline__item ">
+                          <img src="assets/images/about/edu.png" alt="" class="timeline__item__img">
+
+                          <div class="timeline__item__content">
+                            <h6>Bachlor Degree</h6>
+                            <p>
+                              <span>Paris University</span>
+                              <span class="dot"></span>
+                              <span>Full time</span>
+                            </p>
+                          
+                            <div >
+                              <span>Jun 2019 - Present</span>
+                              <span class="dot"></span>
+                              <span> 4 years 9 mos</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div> -->
+
+            <!-- </div> -->
+          </div>
+        </section>
+
+        <!-- Skills section -->
+        <section class="skills section section--white" id="skills">
+          <div class="container">
+            <!-- Heading -->
+            <div class="row" data-cues="fadeIn">
+              <div class="col-12">
+                <div class="heading">
+                  <div class="heading__shape"></div>
+                  <div class="heading__content">
+                    <h2>My Skills & Technologies</h2>
+                    <p>Tools and technologies I have learned and practiced.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row skills__grid" data-cues="fadeIn">
+              <div class="col-lg-6 col-md-6">
+                <div class="details card card--light">
+                  <h4 class="details__title">Frontend Development</h4>
+                  <ul class="details__list clearfix">
+                    <li>React</li>
+                    <li>Vite</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>Bootstrap</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-lg-6 col-md-6">
+                <div class="details card card--light">
+                  <h4 class="details__title">Backend Development</h4>
+                  <ul class="details__list clearfix">
+                    <li>Node.js</li>
+                    <li>Express.js</li>
+                    <li>REST API Development</li>
+                    <li>Authentication</li>
+                    <li>AI / AI-Powered Application Development</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-lg-6 col-md-6">
+                <div class="details card card--light">
+                  <h4 class="details__title">Database</h4>
+                  <ul class="details__list clearfix">
+                    <li>MySQL</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-lg-6 col-md-6">
+                <div class="details card card--light">
+                  <h4 class="details__title">Development Tools</h4>
+                  <ul class="details__list clearfix">
+                    <li>Git</li>
+                    <li>GitHub</li>
+                    <li>Postman</li>
+                    <li>Trello</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Services section -->
+        <section class="services section section--light" id="services">
+          <div class="container">
+            <!-- Heading -->
+            <div class="row" data-cues="fadeIn">
+              <div class="col-12">
+                <div class="heading">
+                  <div class="heading__shape"></div>
+                  <div class="heading__content">
+                    <h2>What I do</h2>
+                    <p>
+                      I design and build clean, user-focused digital experiences
+                      across the web, blending modern front-end development with
+                      practical systems thinking and robust product execution.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row services__grid" data-cues="fadeIn">
+              <!-- service 1 -->
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="service card card--white">
+                  <div class="service__content">
+                    <span class="service__number">01</span>
+                    <h5 class="service__content__title">Web Development</h5>
+                    <p class="service__content__desc">
+                      Design and build responsive, modern, and user-friendly
+                      websites using HTML, CSS, JavaScript, Bootstrap, and
+                      React.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- service 2 -->
+              <!--<div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="service card card--white">
+                  <div class="service__content">
+                    <span class="service__number">02</span>
+                    <h5 class="service__content__title">
+                      IT Support & System Administration
+                    </h5>
+                    <p class="service__content__desc">
+                      Installation, configuration, and maintenance of software
+                      and hardware systems.
+                    </p>
+                  </div>
+                </div>
+              </div> -->
+
+              <!-- service 3 -->
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="service card card--white">
+                  <div class="service__content">
+                    <span class="service__number">02</span>
+                    <h5 class="service__content__title">
+                      Software & Application Development
+                    </h5>
+                    <p class="service__content__desc">
+                      Develop custom software applications to automate processes
+                      and improve business efficiency.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- service 4 -->
+              <!-- <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="service card card--white">
+                  <div class="service__content">
+                    <span class="service__number">04</span>
+                    <h5 class="service__content__title">
+                      Tech Tutoring & Mentoring
+                    </h5>
+                    <p class="service__content__desc">
+                      Personalized tutoring and mentoring in web development,
+                      programming, and IT systems.
+                    </p>
+                  </div>
+                </div>
+              </div> -->
+
+              <!-- service 5 -->
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="service card card--white">
+                  <div class="service__content">
+                    <span class="service__number">03</span>
+                    <h5 class="service__content__title">Office Support</h5>
+                    <p class="service__content__desc">
+                      Assist in managing office systems, IT equipment, and daily
+                      administrative tasks.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Portfolio section -->
+        <section class="portfolio section section--white" id="portfolio">
+          <div class="container">
+            <!-- heading -->
+            <div class="row" data-cues="fadeIn">
+              <div class="col-12">
+                <div class="heading">
+                  <div class="heading__shape"></div>
+                  <div class="heading__content">
+                    <h2>My Portfolio</h2>
+                    <p>A Latest Creative Works in Design and Web .</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="row portfolio__items portfolio__grid"
+              data-cues="fadeIn"
+            >
+              <!-- portfolio-item 1 -->
+
+              <!-- portfolio-item 2 -->
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="portfolio-item card card--light">
+                  <div class="portfolio-item__image">
+                    <img
+                      class="portfolio-item__image__img"
+                      src="assets/images/portfolio/ai-powered-evangadi-forum.svg"
+                      alt="AI-Powered Evangadi Forum"
+                    />
+                    <div class="portfolio-item__image__btn">
+                      <a
+                        href="assets/images/portfolio/ai-powered-evangadi-forum.svg"
+                        class="btn-view"
+                      >
+                        <i class="bi bi-plus"></i
+                      ></a>
+                    </div>
+                  </div>
+
+                  <div class="portfolio-item__content">
+                    <div class="portfolio-item__content__info">
+                      <h5 class="portfolio-item__content__title">
+                        AI-Powered Evangadi Forum
+                      </h5>
+                      <p class="portfolio-item__content__subtitle">
+                        JWT-authenticated forum with Gemini AI feedback, AI
+                        answers, semantic search, and PDF RAG knowledge base.
+                      </p>
+                      <p class="portfolio-item__content__subtitle">
+                        React · Vite · Express · MySQL · Gemini
+                      </p>
+                    </div>
+                    <a
+                      class="btn-link"
+                      href="https://github.com/Hailay21/AI-Powered-Evangadi-Forum"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="GitHub repository"
+                    >
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- portfolio-item 3 -->
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="portfolio-item card card--light">
+                  <div class="portfolio-item__image">
+                    <img
+                      class="portfolio-item__image__img"
+                      src="assets/images/portfolio/chatgpt-clone.png"
+                      alt="ChatGPT Clone"
+                    />
+                    <div class="portfolio-item__image__btn">
+                      <a
+                        href="assets/images/portfolio/chatgpt-clone.png"
+                        class="btn-view"
+                      >
+                        <i class="bi bi-plus"></i
+                      ></a>
+                    </div>
+                  </div>
+
+                  <div class="portfolio-item__content">
+                    <div class="portfolio-item__content__info">
+                      <h5 class="portfolio-item__content__title">
+                        ChatGPT Clone
+                      </h5>
+                      <p class="portfolio-item__content__subtitle">
+                        React/Vite starter implementation; no verified ChatGPT
+                        functionality yet.
+                      </p>
+                      <p class="portfolio-item__content__subtitle">
+                        React · Vite
+                      </p>
+                    </div>
+                    <a
+                      class="btn-link"
+                      href="#"
+                      title="GitHub link placeholder"
+                      aria-label="GitHub link placeholder"
+                    >
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- portfolio-item 4 -->
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="portfolio-item card card--light">
+                  <div class="portfolio-item__image">
+                    <img
+                      class="portfolio-item__image__img"
+                      src="assets/images/portfolio/netflix-clone-logo.png"
+                      alt="Netflix Clone"
+                    />
+                    <div class="portfolio-item__image__btn">
+                      <a
+                        href="assets/images/portfolio/netflix-clone-logo.png"
+                        class="btn-view"
+                      >
+                        <i class="bi bi-plus"></i
+                      ></a>
+                    </div>
+                  </div>
+
+                  <div class="portfolio-item__content">
+                    <div class="portfolio-item__content__info">
+                      <h5 class="portfolio-item__content__title">
+                        Netflix Clone
+                      </h5>
+                      <p class="portfolio-item__content__subtitle">
+                        TMDB-powered movie catalog with category rows and hover
+                        cards; no verified streaming or authentication.
+                      </p>
+                      <p class="portfolio-item__content__subtitle">
+                        React · Vite · Axios · TMDB · Swiper
+                      </p>
+                    </div>
+                    <a
+                      class="btn-link"
+                      href="https://github.com/zelalembelay932/AI-Powered-Fullstack-Application-Development"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="GitHub repository"
+                    >
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-12">
+                <div class="section__readmore">
+                  For More Works Visit
+                  <a
+                    href="portfolio-page.html"
+                    target="_blank"
+                    class="section__readmore__link"
+                    >Our Portfolio</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Clients section -->
+
+        <!--<section class="testimonials section section--light">
+          <div class="container">
+           
+            <div class="row" data-cues="fadeIn">
+              <div class="col-12">
+                <div class="heading">
+                  <div class="heading__shape"></div>
+                  <div class="heading__content">
+                    <h2>My testimonials</h2>
+                    <p>What My Clients Say About Me .</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row" data-cues="fadeIn">
+              <div class="col-lg-12">
+                <div class="swiper testimonials__swiper">
+                  <div class="swiper-wrapper">
+                   
+                    <div class="swiper-slide">
+                      <div class="testimonial card card--white">
+                        <div class="testimonial__image">
+                          <img src="assets/images/testimonials/1.jpg" alt="" />
+                        </div>
+                        <p class="testimonial__text">
+                          Lorem ipsum dolor sit amet consectetur adipisicing
+                          elit. Perferendis, soluta rerum molestias optio
+                          distinctio blanditiis cupiditate
+                        </p>
+                        <div class="testimonial__info">
+                          <p>Amar Smith</p>
+                          <span class="dot"></span>
+                          <p>Priduct manager</p>
+                        </div>
+                      </div>
+                    </div>
+
+                   
+                    <div class="swiper-slide">
+                      <div class="testimonial card card--white">
+                        <div class="testimonial__image">
+                          <img src="assets/images/testimonials/2.jpg" alt="" />
+                        </div>
+                        <p class="testimonial__text">
+                          Lorem ipsum dolor sit amet consectetur adipisicing
+                          elit. Perferendis, soluta rerum molestias optio
+                          distinctio blanditiis cupiditate
+                        </p>
+                        <div class="testimonial__info">
+                          <p>Amar Smith</p>
+                          <span class="dot"></span>
+                          <p>Priduct manager</p>
+                        </div>
+                      </div>
+                    </div>
+
+                   
+                    <div class="swiper-slide">
+                      <div class="testimonial card card--white">
+                        <div class="testimonial__image">
+                          <img src="assets/images/testimonials/3.jpg" alt="" />
+                        </div>
+                        <p class="testimonial__text">
+                          Lorem ipsum dolor sit amet consectetur adipisicing
+                          elit. Perferendis, soluta rerum molestias optio
+                          distinctio blanditiis cupiditate
+                        </p>
+                        <div class="testimonial__info">
+                          <p>Amar Smith</p>
+                          <span class="dot"></span>
+                          <p>Priduct manager</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    
+                    <div class="swiper-slide">
+                      <div class="testimonial card card--white">
+                        <div class="testimonial__image">
+                          <img src="assets/images/testimonials/1.jpg" alt="" />
+                        </div>
+                        <p class="testimonial__text">
+                          Lorem ipsum dolor sit amet consectetur adipisicing
+                          elit. Perferendis, soluta rerum molestias optio
+                          distinctio blanditiis cupiditate
+                        </p>
+                        <div class="testimonial__info">
+                          <p>Amar Smith</p>
+                          <span class="dot"></span>
+                          <p>Priduct manager</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-pagination"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>-->
+
+        <!-- Blog section -->
+
+        <!-- <section class="blog section section--white" id="blog">
+          <div class="container">
+           
+            <div class="row" data-cues="fadeIn">
+              <div class="col-12">
+                <div class="heading">
+                  <div class="heading__shape"></div>
+                  <div class="heading__content">
+                    <h2>My Blog</h2>
+                    <p>The Last Posts About Graphic And Web Design.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row" data-cues="fadeIn">
+             
+              <div class="col-lg-6 col-md-6">
+                <div class="article card card--light">
+                  <div class="article__image">
+                    <img
+                      class="article__image__img"
+                      src="assets/images/blog/1.jpg"
+                      alt=""
+                    />
+                  </div>
+
+                  <div class="article__content">
+                    <div class="article__content__meta">
+                      <a href="#" class="category">web design </a>
+                      <div class="date">
+                        <span>Jan 13,2024</span>
+                        <span class="dot"></span>
+                        <span>3 Min Read</span>
+                      </div>
+                    </div>
+                    <h4 class="article__content__title">
+                      <a href="blog-single.html"
+                        >What's The Different Between Graphic And Web Design</a
+                      >
+                    </h4>
+                    <a
+                      class="btn-default"
+                      href="blog-single.html"
+                      target="_blank"
+                    >
+                      <span>Read More</span>
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              
+              <div class="col-lg-6 col-md-6">
+                <div class="article card card--light">
+                  <div class="article__image">
+                    <img
+                      class="article__image__img"
+                      src="assets/images/blog/2.jpg"
+                      alt=""
+                    />
+                  </div>
+                  <div class="article__content">
+                    <div class="article__content__meta">
+                      <a href="#" class="category">web design </a>
+                      <div class="date">
+                        <span>Jan 13,2024</span>
+                        <span class="dot"></span>
+                        <span>3 Min Read</span>
+                      </div>
+                    </div>
+                    <h4 class="article__content__title">
+                      <a href="blog-single.html"
+                        >How To Create Successful Website For Your Business</a
+                      >
+                    </h4>
+                    <a
+                      class="btn-default"
+                      href="blog-single.html"
+                      target="_blank"
+                    >
+                      <span>Read More</span>
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+             
+              <div class="col-lg-6 col-md-6">
+                <div class="article card card--light">
+                  <div class="article__image">
+                    <img
+                      class="article__image__img"
+                      src="assets/images/blog/3.jpg"
+                      alt=""
+                    />
+                  </div>
+                  <div class="article__content">
+                    <div class="article__content__meta">
+                      <a href="#" class="category">web design </a>
+                      <div class="date">
+                        <span>Jan 13,2024</span>
+                        <span class="dot"></span>
+                        <span>3 Min Read</span>
+                      </div>
+                    </div>
+                    <h4 class="article__content__title">
+                      <a href="blog-single.html"
+                        >What Is Imposter Syndrome? And How You Can Beat It!</a
+                      >
+                    </h4>
+                    <a
+                      class="btn-default"
+                      href="blog-single.html"
+                      target="_blank"
+                    >
+                      <span>Read More</span>
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+             
+              <div class="col-lg-6 col-md-6">
+                <div class="article card card--light">
+                  <div class="article__image">
+                    <img
+                      class="article__image__img"
+                      src="assets/images/blog/4.jpg"
+                      alt=""
+                    />
+                  </div>
+                  <div class="article__content">
+                    <div class="article__content__meta">
+                      <a href="#" class="category">web design </a>
+                      <div class="date">
+                        <span>Jan 13,2024</span>
+                        <span class="dot"></span>
+                        <span>3 Min Read</span>
+                      </div>
+                    </div>
+                    <h4 class="article__content__title">
+                      <a href="blog-single.html"
+                        >5 Best Tools Will Help You To Grow Your Mobile App</a
+                      >
+                    </h4>
+                    <a
+                      class="btn-default"
+                      href="blog-single.html"
+                      target="_blank"
+                    >
+                      <span>Read More</span>
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-12">
+                <div class="section__readmore">
+                  For More Posts Visit
+                  <a
+                    href="blog-page.html"
+                    target="_blank"
+                    class="section__readmore__link"
+                    >Our Blog</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>-->
+
+        <!-- Contact section -->
+        <section class="contact section section--light" id="contact">
+          <div class="container">
+            <!-- heading -->
+            <div class="row" data-cues="fadeIn">
+              <div class="col-12">
+                <div class="heading">
+                  <div class="heading__shape"></div>
+                  <div class="heading__content">
+                    <h2>Contact Me</h2>
+                    <p>Feel Free To Contact Me Any Time</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- conatct-form + info -->
+            <div class="row contact__grid" data-cues="fadeIn">
+              <div class="col-xl-7">
+                <form
+                  action="assets/php/mail.php"
+                  class="contact-form needs-validation card card--white"
+                  novalidate
+                >
+                  <div class="row">
+                    <div class="col-md-6 mb-24">
+                      <input
+                        type="text"
+                        class="form-control contact-form__input"
+                        id="name"
+                        placeholder="Enter Your Name"
+                        required
+                      />
+                      <!-- <div class="valid-feedback"> Looks good!</div> -->
+                      <div class="invalid-feedback">
+                        Please Enter Your Name.
+                      </div>
+                    </div>
+
+                    <div class="col-md-6 mb-24">
+                      <input
+                        type="email"
+                        class="form-control contact-form__input"
+                        id="email"
+                        placeholder="Enter Your Email"
+                        required
+                      />
+                      <!-- <div class="valid-feedback">Looks good!</div> -->
+                      <div class="invalid-feedback">
+                        Please Enter Your Email.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-lg-12 mb-24">
+                      <input
+                        type="text"
+                        class="form-control contact-form__input"
+                        id="subject"
+                        placeholder="Enter Your Subject"
+                        required
+                      />
+                      <div class="invalid-feedback">
+                        Please Enter Your Subject.
+                      </div>
+                    </div>
+
+                    <div class="col-lg-12 mb-24">
+                      <textarea
+                        class="form-control contact-form__input"
+                        id="msg"
+                        rows="5"
+                        placeholder="Enter Your Message"
+                        required
+                      ></textarea>
+                      <div class="invalid-feedback">
+                        Please Enter Your Message.
+                      </div>
+                    </div>
+
+                    <div class="col-12">
+                      <button type="submit" class="btn-default">
+                        <i class="bi bi-send-fill"></i>
+                        <span> Send Message</span>
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+              <div class="col-xl-5">
+                <div class="contact__info card card--white">
+                  <h4>Let's talk about everything!</h4>
+                  <p>
+                    Have a project idea, a question, or an opportunity to
+                    collaborate? I'd love to hear from you! Whether it's web
+                    development, AI-powered applications, or innovative software
+                    solutions, let's connect and turn great ideas into reality.
+                  </p>
+                  <div class="contact__info__items">
+                    <div class="contact-item">
+                      <p class="contact-item__name">WhatsApp:</p>
+                      <p class="contact-item__text">
+                        <i
+                          class="bi bi-telephone-fill contact-item__text__icon"
+                        ></i>
+                        <span>+251905443865</span>
+                      </p>
+                    </div>
+
+                    <div class="contact-item">
+                      <p class="contact-item__name">Email:</p>
+                      <p class="contact-item__text">
+                        <i
+                          class="bi bi-envelope-fill contact-item__text__icon"
+                        ></i>
+                        <span> erkuye.1241@gmail.com</span>
+                      </p>
+                    </div>
+
+                    <div class="contact-item">
+                      <p class="contact-item__name">Adress:</p>
+                      <p class="contact-item__text">
+                        <i
+                          class="bi bi-geo-alt-fill contact-item__text__icon"
+                        ></i>
+                        <span>Addis Ababa, Ethiopia</span>
+                      </p>
+                    </div>
+
+                    <div class="contact-item">
+                      <p class="contact-item__name">Follow:</p>
+                      <div class="contact-item__social-media">
+                        <ul class="social-media">
+                          <li class="social-media__item">
+                            <a href="#" class="social-media__link"
+                              ><i class="bi bi-facebook"></i
+                            ></a>
+                          </li>
+                          <li class="social-media__item">
+                            <a href="#" class="social-media__link"
+                              ><i class="bi bi-twitter-x"></i
+                            ></a>
+                          </li>
+                          <li class="social-media__item">
+                            <a href="#" class="social-media__link"
+                              ><i class="bi bi-instagram"></i
+                            ></a>
+                          </li>
+                          <li class="social-media__item">
+                            <a
+                              href="https://www.linkedin.com/in/erkeselam-million-571839227/"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              class="social-media__link"
+                              aria-label="LinkedIn"
+                              ><i class="bi bi-linkedin"></i
+                            ></a>
+                          </li>
+                          <li class="social-media__item">
+                            <a
+                              href="https://github.com/Erkeselam"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              class="social-media__link"
+                              aria-label="GitHub"
+                            >
+                              <i class="bi bi-github"></i
+                            ></a>
+                          </li>
+                          <li class="social-media__item">
+                            <a
+                              href="https://wa.me/251905443865"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              class="social-media__link"
+                              aria-label="WhatsApp"
+                            >
+                              <i class="bi bi-whatsapp"></i
+                            ></a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <p class="footer__copyright">
+                  © 2026 Erkeselam Million. All rights reserved.
+                </p>
+              </div>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <!-- JS here -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.animatedheadline.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/scrollCue.min.js"></script>
+    <script src="assets/js/index.js"></script>
+  </body>
+</html>

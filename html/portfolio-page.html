@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Title -->
+    <title>Erkeselam Million | AI-Powered Full-Stack Developer</title>
+
+    <!-- CSS here -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" >
+    <link href="assets/css/font/bootstrap-icons.css" rel="stylesheet" >
+    <link href="assets/css/jquery.animatedheadline.css" rel="stylesheet">
+    <link href="assets/css/magnific-popup.css" rel="stylesheet">
+    <link href="assets/css/swiper-bundle.min.css" rel="stylesheet" >
+    <link href="assets/css/scrollCue.css" rel="stylesheet" >
+    <link href="assets/css/style.css" rel="stylesheet" >
+    <link href="assets/css/modern.css" rel="stylesheet" >
+
+     <!-- Fonts -->
+     <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+  </head>
+  <body>
+    <div class="mariam__wraper">
+        <!-- loading -->
+        <div class="loading text-center">
+          <div class="spinner-border" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+        </div>
+
+         <!--menu toggle-->
+          <button class="button-toggle" id="buttonToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+        </button>
+
+          <!--header-->
+          <header class="header header--left">
+            <div class="header__container">
+                <div class="header__logo">
+                  <a href="index.html" aria-label="Erkeselam Million home"><span class="modern-logo">Erkeselam<span>.M</span></span></a>
+                </div>
+
+                <nav class="header__nav">
+                    <div class="header__nav__cross">
+                      <i class="bi bi-x-lg"></i>
+                    </div>  
+                    <ul class="nav">
+                        <li class="nav__item"><a class="nav__link active" aria-current="page" href="index.html#home">Home</a></li>
+                        <li class="nav__item"><a class="nav__link" href="index.html#about">about</a></li>
+                        <li class="nav__item"><a class="nav__link" href="index.html#skills">skills</a></li>
+                        <li class="nav__item"><a class="nav__link" href="index.html#services">services</a></li>
+                        <li class="nav__item"><a class="nav__link" href="index.html#portfolio">portfolio</a></li>
+                        <li class="nav__item"><a class="nav__link" href="index.html#blog">blog</a></li>
+                        <li class="nav__item"><a class="nav__link" href="index.html#contact">contact</a></li>
+                    </ul>      
+                </nav>
+
+                <div class="header__switch-mode">
+                    <div  class="switch-mode">
+                      <button class="switch-mode__icon switch-mode--light" onclick="setTheme('light')" title="Light mode">
+                        <i class="bi bi-sun"></i>
+                      </button>
+
+                      <button class="switch-mode__icon switch-mode--dark" onclick="setTheme('dark')" title="dark mode">
+                        <i class="bi bi-moon-fill"></i>
+                      </button>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+ 
+        <!--Main-->
+        <main class="main">
+
+          
+          <!-- Portfolio page -->
+          <section class="portfolio section section--light"  id="portfolio">
+            <div class="container">
+              
+             <!-- heading -->
+             <div class="row" data-cues="fadeIn">
+              <div class="col-12">
+                  <div class="heading">
+                  <div class="heading__shape"></div>
+                  <div class="heading__content">
+                    <h2 >My Portfolio</h2>
+                    <p>A Latest Creative Works in Design and Web .</p>
+                  </div>
+                  </div>
+              </div>
+            </div>
+
+            <div class="row  portfolio__items" data-cues="fadeIn">
+              <!-- portfolio-item 1 -->
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="portfolio-item card card--white">
+                  <div class="portfolio-item__image">
+                    <img class="portfolio-item__image__img" src="assets/images/portfolio/6.jpg" alt="portfolio"/>
+                    <div class="portfolio-item__image__btn">
+                      <a href="assets/images/portfolio/6.jpg" class="btn-view"> <i class="bi bi-plus"></i></a>
+                    </div>
+                  </div>
+
+                  <div class="portfolio-item__content">
+                    <div class="portfolio-item__content__info">
+                      <h5 class="portfolio-item__content__title">E-commerce app</h5>
+                      <p class="portfolio-item__content__subtitle">App design</p>
+                    </div>
+                    <a class="btn-link" href="portfolio-single.html" target="_blank">
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                 
+                </div>
+              </div>
+
+              <!-- portfolio-item 2 -->
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="portfolio-item card card--white">
+                  <div class="portfolio-item__image">
+                    <img class="portfolio-item__image__img" src="assets/images/portfolio/ai-powered-evangadi-forum.svg" alt="AI-Powered Evangadi Forum"/>
+                    <div class="portfolio-item__image__btn">
+                      <a href="assets/images/portfolio/ai-powered-evangadi-forum.svg" class="btn-view"> <i class="bi bi-plus"></i></a>
+                    </div>
+                  </div>
+
+                  <div class="portfolio-item__content">
+                    <div class="portfolio-item__content__info">
+                      <h5 class="portfolio-item__content__title">AI-Powered Evangadi Forum</h5>
+                      <p class="portfolio-item__content__subtitle">JWT-authenticated forum with Gemini AI feedback, AI answers, semantic search, and PDF RAG knowledge base.</p>
+                      <p class="portfolio-item__content__subtitle">React · Vite · Express · MySQL · Gemini</p>
+                    </div>
+                    <a class="btn-link" href="https://github.com/Hailay21/AI-Powered-Evangadi-Forum" target="_blank" rel="noopener noreferrer" title="GitHub repository">
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                 
+                </div>
+              </div>
+
+              <!-- portfolio-item 3 -->
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="portfolio-item card card--white">
+                  <div class="portfolio-item__image">
+                    <img class="portfolio-item__image__img" src="assets/images/portfolio/chatgpt-clone.png" alt="ChatGPT Clone"/>
+                    <div class="portfolio-item__image__btn">
+                      <a href="assets/images/portfolio/chatgpt-clone.png" class="btn-view"> <i class="bi bi-plus"></i></a>
+                    </div>
+                  </div>
+
+                  <div class="portfolio-item__content">
+                    <div class="portfolio-item__content__info">
+                      <h5 class="portfolio-item__content__title">ChatGPT Clone</h5>
+                      <p class="portfolio-item__content__subtitle">React/Vite starter implementation; no verified ChatGPT functionality yet.</p>
+                      <p class="portfolio-item__content__subtitle">React · Vite</p>
+                    </div>
+                    <a class="btn-link" href="#" title="GitHub link placeholder" aria-label="GitHub link placeholder">
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                 
+                </div>
+              </div>
+
+              <!-- portfolio-item 4 -->
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="portfolio-item card card--white">
+                  <div class="portfolio-item__image">
+                    <img class="portfolio-item__image__img" src="assets/images/portfolio/netflix-clone-logo.png" alt="Netflix Clone"/>
+                    <div class="portfolio-item__image__btn">
+                      <a href="assets/images/portfolio/netflix-clone-logo.png" class="btn-view"> <i class="bi bi-plus"></i></a>
+                    </div>
+                  </div>
+
+                  <div class="portfolio-item__content">
+                    <div class="portfolio-item__content__info">
+                      <h5 class="portfolio-item__content__title">Netflix Clone</h5>
+                      <p class="portfolio-item__content__subtitle">TMDB-powered movie catalog with category rows and hover cards; no verified streaming or authentication.</p>
+                      <p class="portfolio-item__content__subtitle">React · Vite · Axios · TMDB · Swiper</p>
+                    </div>
+                    <a class="btn-link" href="https://github.com/zelalembelay932/AI-Powered-Fullstack-Application-Development" target="_blank" rel="noopener noreferrer" title="GitHub repository">
+                      <i class="bi bi-arrow-up-right-circle"></i>
+                    </a>
+                  </div>
+                 
+                </div>
+              </div>
+              
+            </div>
+
+              <!-- pagination -->
+              <div class="row">
+                <div class="col-lg-12">
+                  <ul class="pagination mt-24">
+                    <li ><a href="#" class="pagination__number pagination--active">1</a></li>
+                    <li ><a href="#" class="pagination__number">2</a></li>
+                    <li ><a href="#" class="pagination__number">3</a></li>
+                    <li ><a href="#" class="pagination__number">4</a></li>
+                    <li ><a href="#" class="pagination__number">5</a></li>
+                  </ul>
+                </div>
+              </div>
+          
+            </div>
+          </section>
+
+          <!-- Footer -->
+          <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <p class="footer__copyright">© 2026 Erkeselam Million. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+          </footer>
+        </main>
+    </div>
+  
+    <!-- JS here -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js" ></script>
+    <script src="assets/js/jquery.animatedheadline.min.js" ></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/scrollCue.min.js"></script>
+    <script src="assets/js/index.js" ></script>
+
+
+
+  </body>
+</html>
